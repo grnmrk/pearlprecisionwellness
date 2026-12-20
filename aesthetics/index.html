@@ -80,10 +80,19 @@
     .launch-content__label{font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:var(--coral);margin-bottom:14px;font-weight:300}
     .launch-content__title{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(28px,3.5vw,40px);text-transform:uppercase;line-height:0.95;margin-bottom:20px}
     .launch-content__body{font-size:14px;line-height:1.85;color:rgba(26,26,26,0.65);font-weight:300;margin-bottom:28px}
-    .launch-list li{padding:18px 0;border-bottom:1px solid rgba(207,123,114,0.16)}
-    .launch-list li:first-child{border-top:1px solid rgba(207,123,114,0.16)}
+    .launch-list > li{padding:18px 0;border-bottom:1px solid rgba(207,123,114,0.16)}
+    .launch-list > li:first-child{border-top:1px solid rgba(207,123,114,0.16)}
+    .launch-list__head{display:flex;align-items:center;gap:8px}
     .launch-list__name{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:22px;letter-spacing:0.03em;text-transform:uppercase;color:var(--black);line-height:1}
     .launch-list__detail{margin-top:6px;font-size:13px;line-height:1.5;color:rgba(26,26,26,0.55);font-weight:300}
+    .launch-sublist{margin-top:12px;padding-left:2px}
+    .launch-sublist li{display:flex;align-items:center;gap:8px;padding:7px 0}
+    .launch-sublist__name{font-size:13px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(26,26,26,0.72);font-weight:400}
+    .info-tip{position:relative;display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border:1px solid rgba(207,123,114,0.55);border-radius:50%;background:transparent;color:var(--coral-dark);font-family:'Raleway',sans-serif;font-size:9px;font-weight:500;line-height:1;cursor:pointer;flex-shrink:0;padding:0}
+    .info-tip:hover,.info-tip:focus-visible,.info-tip.is-open{background:var(--coral);border-color:var(--coral);color:var(--white);outline:none}
+    .info-tip__text{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translateX(-50%);width:220px;padding:10px 12px;background:var(--black);color:var(--white);font-family:'Raleway',sans-serif;font-size:12px;font-weight:300;line-height:1.5;letter-spacing:0.01em;text-transform:none;text-align:left;border-radius:8px;box-shadow:0 8px 24px rgba(26,26,26,0.16);opacity:0;visibility:hidden;pointer-events:none;z-index:5}
+    .info-tip__text::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--black)}
+    .info-tip:hover .info-tip__text,.info-tip:focus-visible .info-tip__text,.info-tip.is-open .info-tip__text{opacity:1;visibility:visible}
     .pricing-preview{padding:80px;background:var(--white);border-top:1px solid rgba(207,123,114,0.12)}
     .pricing-preview__note{font-size:12px;color:rgba(26,26,26,0.45);font-style:italic;margin-top:20px;font-weight:300}
     .price-rows{display:flex;flex-direction:column;gap:10px;margin-top:24px}
@@ -151,6 +160,12 @@
       .nav-logo img { height: 30px; }
       .brand-lockup__name { font-size: 20px; }
       .brand-lockup__sub { font-size: 8px; letter-spacing: 0.12em; padding-top: 3px; }
+      .launch-list > li,
+      .launch-list__head,
+      .launch-sublist li{position:relative}
+      .info-tip{position:static}
+      .info-tip__text{width:auto; left:0; right:0; bottom:auto; top:calc(100% + 8px); transform:none}
+      .info-tip__text::after{display:none}
     }
   </style>
 </head>
@@ -193,23 +208,65 @@
         <p class="launch-content__body">Our aesthetic offerings focus on skin quality, rejuvenation, and refined cosmetic procedures for natural looking results.</p>
         <ul class="launch-list">
           <li>
-            <p class="launch-list__name">Laser Treatments</p>
+            <div class="launch-list__head">
+              <p class="launch-list__name">Laser Treatments</p>
+              <button class="info-tip" type="button" aria-label="About Laser Treatments">i<span class="info-tip__text" role="tooltip">Laser treatments use focused light to improve pigment, redness, texture, and signs of aging.</span></button>
+            </div>
             <p class="launch-list__detail">Skin rejuvenation, pigmentation, redness, and texture</p>
+            <ul class="launch-sublist">
+              <li>
+                <span class="launch-sublist__name">Alma CO2 Laser</span>
+                <button class="info-tip" type="button" aria-label="About Alma CO2 Laser">i<span class="info-tip__text" role="tooltip">Alma CO2 is a fractional laser that resurfaces the skin to refine texture, lines, and scars.</span></button>
+              </li>
+              <li>
+                <span class="launch-sublist__name">Moxi Laser</span>
+                <button class="info-tip" type="button" aria-label="About Moxi Laser">i<span class="info-tip__text" role="tooltip">Moxi is a gentle laser that brightens tone and softens early signs of aging.</span></button>
+              </li>
+            </ul>
           </li>
           <li>
-            <p class="launch-list__name">Neuromodulators</p>
+            <div class="launch-list__head">
+              <p class="launch-list__name">Neuromodulators</p>
+              <button class="info-tip" type="button" aria-label="About Neuromodulators">i<span class="info-tip__text" role="tooltip">Neuromodulators relax targeted muscles to soften expression lines such as frown lines and crow's feet.</span></button>
+            </div>
             <p class="launch-list__detail">Botox®, Dysport® &amp; Daxxify®</p>
           </li>
           <li>
-            <p class="launch-list__name">Dermal Fillers</p>
+            <div class="launch-list__head">
+              <p class="launch-list__name">Dermal Fillers</p>
+              <button class="info-tip" type="button" aria-label="About Dermal Fillers">i<span class="info-tip__text" role="tooltip">Dermal fillers restore volume and refine facial contours for a balanced, natural-looking result.</span></button>
+            </div>
             <p class="launch-list__detail">Facial balancing, contouring, and volume restoration</p>
+            <ul class="launch-sublist">
+              <li>
+                <span class="launch-sublist__name">Restylane</span>
+                <button class="info-tip" type="button" aria-label="About Restylane">i<span class="info-tip__text" role="tooltip">Restylane is a hyaluronic acid filler used to restore volume and smooth lines.</span></button>
+              </li>
+              <li>
+                <span class="launch-sublist__name">RHA</span>
+                <button class="info-tip" type="button" aria-label="About RHA">i<span class="info-tip__text" role="tooltip">RHA fillers are designed to move with natural facial expressions while adding volume and contour.</span></button>
+              </li>
+            </ul>
           </li>
           <li>
-            <p class="launch-list__name">Microneedling</p>
+            <div class="launch-list__head">
+              <p class="launch-list__name">Sculptra</p>
+              <button class="info-tip" type="button" aria-label="About Sculptra">i<span class="info-tip__text" role="tooltip">Sculptra is a collagen-stimulating injectable that gradually restores facial volume over time.</span></button>
+            </div>
+            <p class="launch-list__detail">Gradual collagen stimulation and volume restoration</p>
+          </li>
+          <li>
+            <div class="launch-list__head">
+              <p class="launch-list__name">Microneedling</p>
+              <button class="info-tip" type="button" aria-label="About Microneedling">i<span class="info-tip__text" role="tooltip">Microneedling uses fine needles to stimulate collagen and improve texture, pores, and overall skin quality.</span></button>
+            </div>
             <p class="launch-list__detail">Collagen stimulation and skin rejuvenation</p>
           </li>
           <li>
-            <p class="launch-list__name">Regenerative Aesthetics</p>
+            <div class="launch-list__head">
+              <p class="launch-list__name">Regenerative Aesthetics</p>
+              <button class="info-tip" type="button" aria-label="About Regenerative Aesthetics">i<span class="info-tip__text" role="tooltip">Regenerative aesthetics use treatments such as PRP, PRF, and PDGF to support skin repair and quality.</span></button>
+            </div>
             <p class="launch-list__detail">PRP, PRF &amp; PDGF treatments</p>
           </li>
         </ul>
@@ -268,5 +325,22 @@
       </div>
     </div>
   </footer>
+  <script>
+    const tips = document.querySelectorAll('.info-tip');
+    tips.forEach((tip) => {
+      tip.addEventListener('click', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        const open = tip.classList.contains('is-open');
+        tips.forEach((other) => other.classList.remove('is-open'));
+        if (!open) tip.classList.add('is-open');
+      });
+    });
+    document.addEventListener('click', (event) => {
+      if (!event.target.closest('.info-tip')) {
+        tips.forEach((tip) => tip.classList.remove('is-open'));
+      }
+    });
+  </script>
 </body>
 </html>
