@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Medical Dermatology, Pearl Precision Wellness</title>
-  <meta name="description" content="Evidence-based medical dermatology for acne, eczema, psoriasis, hair loss, spot checks, and in-office procedures. Pearl Precision Wellness, Centennial, CO." />
+  <title>Medical Dermatology, Pearl Precision</title>
+  <meta name="description" content="Evidence-based medical dermatology for acne, eczema, psoriasis, hair loss, spot checks, and in-office procedures. Pearl Precision, Centennial, CO." />
   <link rel="icon" type="image/png" href="/ppw-logo-icon.png" />
   <link rel="apple-touch-icon" href="/ppw-logo-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,8 +18,48 @@
     a{text-decoration:none;color:inherit}
     ul{list-style:none}
     nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--cream);display:flex;align-items:center;justify-content:space-between;padding:0 32px;height:80px;border-bottom:1px solid rgba(207,123,114,0.15)}
-    .nav-logo{display:inline-flex;align-items:center;gap:10px;font-family:'Raleway',sans-serif;font-weight:400;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:var(--coral-dark)}
-    .nav-logo img { height: 28px; width: auto; display: block; }
+    
+    
+    
+    .nav-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--coral-dark);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .nav-logo img { height: 36px; width: auto; display: block; }
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .brand-lockup__name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 0.95;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: inherit;
+    }
+    .brand-lockup__sub {
+      display: block;
+      width: 100%;
+      padding-top: 4px;
+      border-top: 1px solid rgba(207,123,114,0.35);
+      font-family: 'Raleway', sans-serif;
+      font-weight: 400;
+      font-size: 9px;
+      line-height: 1;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--coral);
+      white-space: nowrap;
+    }
+
     .nav-links{display:flex;align-items:center;gap:12px}
     .nav-link{font-family:'Raleway',sans-serif;font-weight:300;font-size:10px;letter-spacing:0.05em;text-transform:uppercase;color:var(--coral-dark);position:relative;white-space:nowrap}
     .nav-link::after{content:'';position:absolute;bottom:-3px;left:0;right:0;height:1px;background:var(--coral);transform:scaleX(0);transition:transform .25s}
@@ -69,8 +109,25 @@
     .form-success__body{font-size:14px;color:rgba(26,26,26,0.6);line-height:1.7;font-weight:300}
     .site-footer{background:var(--salmon-bg)}
     .footer-main{padding:60px 80px 48px;display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:64px}
-    .footer-brand__logo{font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:var(--white);display:flex;align-items:center;gap:10px;margin-bottom:14px}
-    .footer-brand__logo img { height: 24px; width: auto; display: block; }
+    
+    
+    
+    .footer-brand__logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--white);
+      margin-bottom: 14px;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .footer-brand__logo img { height: 34px; width: auto; display: block; }
+    .footer-brand__logo .brand-lockup__name { font-size: 24px; }
+    .footer-brand__logo .brand-lockup__sub {
+      color: rgba(255,255,255,0.78);
+      border-top-color: rgba(255,255,255,0.35);
+    }
+
     .footer-brand__tagline{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:rgba(255,255,255,0.7);line-height:1.65;margin-bottom:32px;max-width:360px;font-weight:300}
     .footer-socials{display:flex;gap:12px}
     .footer-social{width:38px;height:38px;border:1px solid rgba(255,255,255,0.35);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--white);transition:background .25s,border-color .25s,transform .2s}
@@ -93,15 +150,20 @@
       .footer-bottom{padding:18px 32px;flex-direction:column;align-items:flex-start}
     }
   @media(max-width:1260px){.nav-links{display:none}.nav-hamburger{display:flex}}
+      @media (max-width: 600px) {
+
+      .nav-logo img { height: 30px; }
+      .brand-lockup__name { font-size: 20px; }
+      .brand-lockup__sub { font-size: 8px; letter-spacing: 0.12em; padding-top: 3px; }
+    }
   </style>
 </head>
 <body>
   <nav>
-    <a href="/home" class="nav-logo"><img src="/ppw-mark.png" alt="" width="20" height="28">Pearl Precision Wellness</a>
+    <a href="/home" class="nav-logo" aria-label="Pearl Precision"><img src="/ppw-mark.png" alt="" width="20" height="28"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
     <div class="nav-links">
       <a href="/home/#our-focus" class="nav-link">About</a>
       <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-      <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
       <a href="/medical-dermatology" class="nav-link active">Medical Dermatology</a>
       <a href="/aesthetics" class="nav-link">Aesthetics</a>
       <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -114,7 +176,6 @@
   <div class="nav-mobile" id="mobileNav">
     <a href="/home/#our-focus" class="nav-link">About</a>
     <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-    <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
     <a href="/medical-dermatology" class="nav-link active">Medical Dermatology</a>
     <a href="/aesthetics" class="nav-link">Aesthetics</a>
     <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -181,7 +242,7 @@
   <footer class="site-footer">
     <div class="footer-main">
       <div class="footer-brand">
-        <a href="/home" class="footer-brand__logo"><img src="/ppw-mark-white.png" alt="" width="17" height="24">Pearl Precision Wellness</a>
+        <a href="/home" class="footer-brand__logo" aria-label="Pearl Precision"><img src="/ppw-mark-white.png" alt="" width="17" height="24"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
         <p class="footer-brand__tagline">Integrative Dermatology for Skin, Gut, Hormones, and Whole-Body Health</p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/pearlprecisionwellness/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram">
@@ -197,7 +258,6 @@
         <ul class="footer-col__list">
           <li><a href="/home/#our-focus">About</a></li>
           <li><a href="/integrative-dermatology">Integrative Dermatology</a></li>
-          <li><a href="/functional-medicine">Functional Medicine</a></li>
           <li><a href="/medical-dermatology">Medical Dermatology</a></li>
           <li><a href="/aesthetics">Aesthetics</a></li>
           <li><a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener">Clients</a></li>
@@ -210,15 +270,15 @@
         <p class="footer-col__label">Services</p>
         <ul class="footer-col__list">
           <li><a href="/integrative-dermatology">Integrative Dermatology</a></li>
-          <li><a href="/functional-medicine">Functional Medicine</a></li>
           <li><a href="/medical-dermatology">Medical Dermatology</a></li>
           <li><a href="https://pearlprecisionwellness.janeapp.com/" target="_blank" rel="noopener">Book an Appointment</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-bottom__copy">© 2026 Pearl Precision Wellness. All Rights Reserved.</p>
+      <p class="footer-bottom__copy">© 2026 Pearl Precision. All Rights Reserved.</p>
       <div class="footer-bottom__legal">
+        <a href="/billing-and-insurance">Billing &amp; Insurance</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
       </div>

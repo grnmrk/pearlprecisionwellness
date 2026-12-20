@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hormonal Health, Pearl Precision Wellness</title>
-  <meta name="description" content="Root-cause functional medicine for hormonal imbalances including PCOS, perimenopause, estrogen dominance, and adrenal dysfunction. Pearl Precision Wellness, Centennial, CO." />
+  <title>Hormonal Health, Pearl Precision</title>
+  <meta name="description" content="Root-cause care for hormonal imbalances including PCOS, perimenopause, estrogen dominance, and adrenal dysfunction. Pearl Precision, Centennial, CO." />
   <link rel="icon" type="image/png" href="/ppw-logo-icon.png" />
   <link rel="apple-touch-icon" href="/ppw-logo-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,8 +30,48 @@
 
     /* ── NAV ── */
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: var(--cream); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; height: 80px; border-bottom: 1px solid rgba(207,123,114,0.15); }
-    .nav-logo {display:inline-flex;align-items:center;gap:10px; font-family: 'Raleway', sans-serif; font-weight: 400; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--coral-dark); }
-    .nav-logo img { height: 28px; width: auto; display: block; }
+    
+    
+    
+    .nav-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--coral-dark);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .nav-logo img { height: 36px; width: auto; display: block; }
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .brand-lockup__name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 0.95;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: inherit;
+    }
+    .brand-lockup__sub {
+      display: block;
+      width: 100%;
+      padding-top: 4px;
+      border-top: 1px solid rgba(207,123,114,0.35);
+      font-family: 'Raleway', sans-serif;
+      font-weight: 400;
+      font-size: 9px;
+      line-height: 1;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--coral);
+      white-space: nowrap;
+    }
+
     .nav-links { display: flex; align-items: center; gap: 12px; }
     .nav-link { font-family: 'Raleway', sans-serif; font-weight: 300; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--coral-dark); position: relative; transition: color 0.2s; white-space: nowrap; }
     .nav-link::after { content: ''; position: absolute; bottom: -3px; left: 0; right: 0; height: 1px; background: var(--coral); transform: scaleX(0); transition: transform 0.25s ease; }
@@ -561,8 +601,25 @@
     .footer-cta__btn { display: inline-block; border: 1.5px solid var(--white); border-radius: 50px; padding: 14px 36px; font-family: 'Raleway', sans-serif; font-weight: 500; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--white); white-space: nowrap; flex-shrink: 0; transition: background 0.25s, color 0.25s; }
     .footer-cta__btn:hover { background: var(--white); color: var(--salmon-bg); }
     .footer-main { padding: 60px 80px 48px; display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 64px; }
-    .footer-brand__logo { font-family: 'Raleway', sans-serif; font-weight: 400; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--white); display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
-    .footer-brand__logo img { height: 24px; width: auto; display: block; }
+    
+    
+    
+    .footer-brand__logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--white);
+      margin-bottom: 14px;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .footer-brand__logo img { height: 34px; width: auto; display: block; }
+    .footer-brand__logo .brand-lockup__name { font-size: 24px; }
+    .footer-brand__logo .brand-lockup__sub {
+      color: rgba(255,255,255,0.78);
+      border-top-color: rgba(255,255,255,0.35);
+    }
+
     .footer-brand__tagline { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-style: italic; font-size: 15px; color: rgba(255,255,255,0.7); line-height: 1.65; margin-bottom: 32px; max-width: 360px; }
     .footer-socials { display: flex; gap: 12px; }
     .footer-social { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,0.35); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); transition: background 0.25s, border-color 0.25s, transform 0.2s; }
@@ -608,6 +665,11 @@
       .footer-bottom { padding: 18px 32px; flex-direction: column; align-items: flex-start; gap: 10px; }
     }
     @media (max-width: 600px) {
+
+      .nav-logo img { height: 30px; }
+      .brand-lockup__name { font-size: 20px; }
+      .brand-lockup__sub { font-size: 8px; letter-spacing: 0.12em; padding-top: 3px; }
+
       .approach-steps { grid-template-columns: 1fr; }
       .footer-main { grid-template-columns: 1fr; gap: 32px; }
     }
@@ -618,11 +680,10 @@
 
   <!-- NAV -->
   <nav>
-    <a href="/home" class="nav-logo"><img src="/ppw-mark.png" alt="" width="20" height="28">Pearl Precision Wellness</a>
+    <a href="/home" class="nav-logo" aria-label="Pearl Precision"><img src="/ppw-mark.png" alt="" width="20" height="28"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
     <div class="nav-links">
       <a href="/home/#our-focus" class="nav-link">About</a>
       <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-      <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
       <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
       <a href="/aesthetics" class="nav-link">Aesthetics</a>
       <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -637,7 +698,6 @@
   <div class="nav-mobile" id="mobileNav">
     <a href="/home/#our-focus" class="nav-link">About</a>
     <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-    <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
     <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
     <a href="/aesthetics" class="nav-link">Aesthetics</a>
     <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -685,7 +745,7 @@
       <div class="condition-explain__body">
         <p>Hormones don't exist in isolation. Estrogen, progesterone, cortisol, thyroid hormones, insulin, and androgens are all part of a deeply interconnected system, and when one is dysregulated, others follow.</p>
         <p>Conventional labs often test for the most obvious imbalances, but miss the subtler patterns that drive real symptoms: estrogen dominance in the presence of technically "normal" levels, cortisol dysregulation that doesn't show up as frank adrenal failure, or thyroid function that falls within range but is nowhere near optimal.</p>
-        <p>Functional medicine reinterprets these signals differently. We look at the full hormonal cascade, the upstream triggers, and the downstream effects not just whether a number falls inside a reference range.</p>
+        <p>Our approach reinterprets these signals differently. We look at the full hormonal cascade, the upstream triggers, and the downstream effects not just whether a number falls inside a reference range.</p>
       </div>
     </div>
     <div>
@@ -733,7 +793,7 @@
         <h2 class="conventional-gap__title">Why "Your Labs Look Fine" Isn't the Full Picture</h2>
         <div class="conventional-gap__body">
           <p>Conventional hormone panels typically test TSH, estradiol, and sometimes testosterone, evaluated against broad population reference ranges designed to catch disease not optimize health.</p>
-          <p>Functional medicine uses optimal ranges not just normal ranges. It looks at ratios between hormones, the rhythm of cortisol throughout the day, how hormones are being metabolized, and what's driving the pattern in the first place.</p>
+          <p>We use optimal ranges not just normal ranges. We look at ratios between hormones, the rhythm of cortisol throughout the day, how hormones are being metabolized, and what's driving the pattern in the first place.</p>
         </div>
       </div>
       <div>
@@ -762,7 +822,7 @@
         <div class="approach-step__number">02</div>
         <h3 class="approach-step__title">Advanced Diagnostics</h3>
         <div class="approach-step__accent"></div>
-        <p class="approach-step__body">Targeted functional testing goes beyond standard panels to map your full hormonal picture, including how hormones are made, transported, and metabolized, and what's upstream causing the disruption.</p>
+        <p class="approach-step__body">Targeted advanced testing goes beyond standard panels to map your full hormonal picture, including how hormones are made, transported, and metabolized, and what's upstream causing the disruption.</p>
       </div>
       <div class="approach-step">
         <div class="approach-step__number">03</div>
@@ -785,7 +845,7 @@
       <div>
         <p class="testing-section__label">What we test</p>
         <h2 class="testing-section__title">Advanced Hormonal Diagnostics</h2>
-        <p class="testing-section__body">We use functional testing that goes significantly beyond what's ordered in a standard office visit, looking at the full hormonal cascade not just isolated values.</p>
+        <p class="testing-section__body">We use advanced testing that goes significantly beyond what's ordered in a standard office visit, looking at the full hormonal cascade not just isolated values.</p>
         <a href="https://pearlprecisionwellness.janeapp.com/" target="_blank" rel="noopener" class="btn-outline-coral">Discuss Your Testing</a>
       </div>
       <div class="testing-grid">
@@ -829,7 +889,7 @@
           <div class="faq-icon"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="6" y1="1" x2="6" y2="11"/><line x1="1" y1="6" x2="11" y2="6"/></svg></div>
         </button>
         <div class="faq-answer">
-          <p class="faq-a">Conventional lab reference ranges are wide, designed to identify clinical disease not to define optimal function. A value can sit within the normal range and still represent a significant imbalance for your individual physiology. Functional medicine evaluates hormones using tighter optimal ranges, looks at ratios between hormones, and investigates upstream drivers that standard panels don't assess.</p>
+          <p class="faq-a">Conventional lab reference ranges are wide, designed to identify clinical disease not to define optimal function. A value can sit within the normal range and still represent a significant imbalance for your individual physiology. We evaluate hormones using tighter optimal ranges, look at ratios between hormones, and investigate upstream drivers that standard panels don't assess.</p>
         </div>
       </div>
 
@@ -855,11 +915,11 @@
 
       <div class="faq-item">
         <button class="faq-btn" onclick="toggleFaq(this)">
-          <span class="faq-q">Can functional medicine help with PCOS if I've been told it's just about birth control?</span>
+          <span class="faq-q">Can this approach help with PCOS if I've been told it's just about birth control?</span>
           <div class="faq-icon"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="6" y1="1" x2="6" y2="11"/><line x1="1" y1="6" x2="11" y2="6"/></svg></div>
         </button>
         <div class="faq-answer">
-          <p class="faq-a">Absolutely. PCOS is a metabolic and hormonal syndrome with several distinct subtypes, driven by insulin resistance, inflammation, adrenal dysfunction, or a combination. The oral contraceptive pill manages symptoms but doesn't address the underlying mechanism. Functional medicine investigates which subtype you have and addresses the root drivers, which makes a significant difference in long-term outcomes.</p>
+          <p class="faq-a">Absolutely. PCOS is a metabolic and hormonal syndrome with several distinct subtypes, driven by insulin resistance, inflammation, adrenal dysfunction, or a combination. The oral contraceptive pill manages symptoms but doesn't address the underlying mechanism. We investigate which subtype you have and address the root drivers, which makes a significant difference in long-term outcomes.</p>
         </div>
       </div>
 
@@ -869,7 +929,7 @@
           <div class="faq-icon"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="6" y1="1" x2="6" y2="11"/><line x1="1" y1="6" x2="11" y2="6"/></svg></div>
         </button>
         <div class="faq-answer">
-          <p class="faq-a">Pearl Precision Wellness is a direct-pay practice and does not bill insurance directly. This model allows us to spend the time your care requires and order the testing that's actually relevant, without insurance restrictions. Many clients use HSA or FSA funds for consultations and supplements. We're happy to provide documentation to support out-of-network reimbursement where applicable.</p>
+          <p class="faq-a">Pearl Precision is a direct-pay practice and does not bill insurance directly. This model allows us to spend the time your care requires and order the testing that's actually relevant, without insurance restrictions. Many clients use HSA or FSA funds for consultations and supplements. We're happy to provide documentation to support out-of-network reimbursement where applicable. More detail is on the <a href="/billing-and-insurance" style="color:var(--coral-dark);border-bottom:1px solid rgba(207,123,114,0.35);">billing and insurance</a> page.</p>
         </div>
       </div>
 
@@ -880,7 +940,7 @@
   <section class="condition-cta">
     <h2 class="condition-cta__title">Ready to understand your hormones?</h2>
     <div class="condition-cta__right">
-      <p class="condition-cta__body">Start with a free discovery call. We'll talk through your history, what you've tried, and whether functional medicine is the right fit for what you're experiencing.</p>
+      <p class="condition-cta__body">Start with a free discovery call. We'll talk through your history, what you've tried, and whether this approach is the right fit for what you're experiencing.</p>
       <a href="https://pearlprecisionwellness.janeapp.com/" target="_blank" rel="noopener" class="btn-white">Book an Appointment</a>
     </div>
   </section>
@@ -893,7 +953,7 @@
     </div>
     <div class="footer-main">
       <div class="footer-brand">
-        <a href="/home" class="footer-brand__logo"><img src="/ppw-mark-white.png" alt="" width="17" height="24">Pearl Precision Wellness</a>
+        <a href="/home" class="footer-brand__logo" aria-label="Pearl Precision"><img src="/ppw-mark-white.png" alt="" width="17" height="24"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
         <p class="footer-brand__tagline">Integrative Dermatology for Skin, Gut, Hormones, and Whole-Body Health</p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/pearlprecisionwellness/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram">
@@ -909,7 +969,6 @@
         <ul class="footer-col__list">
           <li><a href="/home/#our-focus">About</a></li>
           <li><a href="/integrative-dermatology">Integrative Dermatology</a></li>
-          <li><a href="/functional-medicine">Functional Medicine</a></li>
           <li><a href="/medical-dermatology">Medical Dermatology</a></li>
           <li><a href="/aesthetics">Aesthetics</a></li>
           <li><a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener">Clients</a></li>
@@ -932,8 +991,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-bottom__copy">© 2026 Pearl Precision Wellness. All Rights Reserved.</p>
+      <p class="footer-bottom__copy">© 2026 Pearl Precision. All Rights Reserved.</p>
       <div class="footer-bottom__legal">
+        <a href="/billing-and-insurance">Billing &amp; Insurance</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
       </div>

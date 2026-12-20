@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Use, Pearl Precision Wellness</title>
+  <title>Terms of Use, Pearl Precision</title>
   <link rel="icon" type="image/png" href="/ppw-logo-icon.png" />
   <link rel="apple-touch-icon" href="/ppw-logo-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,18 +40,48 @@
       height: 80px;
       border-bottom: 1px solid rgba(207,123,114,0.15);
     }
+    
+    
+    
     .nav-logo {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 11px;
+      color: var(--coral-dark);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .nav-logo img { height: 36px; width: auto; display: block; }
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .brand-lockup__name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 0.95;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: inherit;
+    }
+    .brand-lockup__sub {
+      display: block;
+      width: 100%;
+      padding-top: 4px;
+      border-top: 1px solid rgba(207,123,114,0.35);
       font-family: 'Raleway', sans-serif;
       font-weight: 400;
-      font-size: 13px;
-      letter-spacing: 0.18em;
+      font-size: 9px;
+      line-height: 1;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--coral-dark);
+      color: var(--coral);
+      white-space: nowrap;
     }
-    .nav-logo img { height: 28px; width: auto; display: block; }
+
     .nav-links { display: flex; align-items: center; gap: 12px; }
     .nav-link {
       font-family: 'Raleway', sans-serif;
@@ -326,17 +356,25 @@
       grid-template-columns: 1.6fr 1fr 1fr;
       gap: 64px;
     }
+    
+    
+    
     .footer-brand__logo {
-      font-family: 'Raleway', sans-serif;
-      font-weight: 400;
-      font-size: 12px;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 11px;
       color: var(--white);
-      display: flex; align-items: center; gap: 10px;
       margin-bottom: 14px;
+      text-transform: none;
+      letter-spacing: 0;
     }
-    .footer-brand__logo img { height: 24px; width: auto; display: block; }
+    .footer-brand__logo img { height: 34px; width: auto; display: block; }
+    .footer-brand__logo .brand-lockup__name { font-size: 24px; }
+    .footer-brand__logo .brand-lockup__sub {
+      color: rgba(255,255,255,0.78);
+      border-top-color: rgba(255,255,255,0.35);
+    }
+
     .footer-brand__tagline {
       font-family: 'Cormorant Garamond', serif;
       font-weight: 300;
@@ -416,6 +454,11 @@
       .footer-bottom { padding: 18px 32px; flex-direction: column; align-items: flex-start; gap: 10px; }
     }
     @media (max-width: 600px) {
+
+      .nav-logo img { height: 30px; }
+      .brand-lockup__name { font-size: 20px; }
+      .brand-lockup__sub { font-size: 8px; letter-spacing: 0.12em; padding-top: 3px; }
+
       .footer-main { grid-template-columns: 1fr; gap: 32px; }
     }
   @media(max-width:1260px){.nav-links{display:none}.nav-hamburger{display:flex}}
@@ -425,11 +468,10 @@
 
   <!-- NAV -->
   <nav>
-    <a href="/home" class="nav-logo"><img src="/ppw-mark.png" alt="" width="20" height="28">Pearl Precision Wellness</a>
+    <a href="/home" class="nav-logo" aria-label="Pearl Precision"><img src="/ppw-mark.png" alt="" width="20" height="28"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
     <div class="nav-links">
       <a href="/home/#our-focus" class="nav-link">About</a>
       <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-      <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
       <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
       <a href="/aesthetics" class="nav-link">Aesthetics</a>
       <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -444,7 +486,6 @@
   <div class="nav-mobile" id="mobileNav">
     <a href="/home/#our-focus" class="nav-link">About</a>
     <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-    <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
     <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
     <a href="/aesthetics" class="nav-link">Aesthetics</a>
     <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -457,21 +498,21 @@
   <section class="page-hero">
     <p class="page-hero__eyebrow">Legal</p>
     <h1 class="page-hero__title">Terms<br>of Use</h1>
-    <p class="page-hero__meta">Effective date: April 1, 2026 &nbsp;·&nbsp; Pearl Precision Wellness, Centennial, Colorado</p>
+    <p class="page-hero__meta">Effective date: April 1, 2026 &nbsp;·&nbsp; Pearl Precision, Centennial, Colorado</p>
   </section>
 
   <!-- TERMS BODY -->
   <div class="terms-body">
 
     <p class="terms-intro">
-      Please read these Terms of Use carefully before using pearlprecisionwellness.com or any services offered by Pearl Precision Wellness. By accessing this website or engaging with our services, you agree to be bound by the terms below. If you do not agree, please do not use this site.
+      Please read these Terms of Use carefully before using pearlprecisionwellness.com or any services offered by Pearl Precision. By accessing this website or engaging with our services, you agree to be bound by the terms below. If you do not agree, please do not use this site.
     </p>
 
     <!-- 1 -->
     <div class="terms-section">
       <p class="terms-section__number">01</p>
-      <h2 class="terms-section__title">About Pearl Precision Wellness</h2>
-      <p>Pearl Precision Wellness is a functional medicine practice at 7180 E Orchard Road, Suite 300, Centennial, Colorado 80111. We offer health and wellness services, educational content, and booking resources through this website. Our practice is led by a board-certified Physician Assistant with advanced training in functional medicine and dermatology. Reach us at <a href="mailto:hello@pearlprecisionwellness.com">hello@pearlprecisionwellness.com</a> or <a href="tel:+17209842523">(720) 984-2523</a>.</p>
+      <h2 class="terms-section__title">About Pearl Precision</h2>
+      <p>Pearl Precision is an integrative dermatology practice at 7180 E Orchard Road, Suite 300, Centennial, Colorado 80111. We offer health and wellness services, educational content, and booking resources through this website. Our practice is led by a board-certified Physician Assistant with advanced training in dermatology and whole-body, root-cause care. Reach us at <a href="mailto:hello@pearlprecisionwellness.com">hello@pearlprecisionwellness.com</a> or <a href="tel:+17209842523">(720) 984-2523</a>.</p>
     </div>
 
     <!-- 2 -->
@@ -501,7 +542,7 @@
     <div class="terms-section">
       <p class="terms-section__number">04</p>
       <h2 class="terms-section__title">Intellectual Property</h2>
-      <p>All content on this website, including text, graphics, logos, photography, design, and code, is the property of Pearl Precision Wellness and is protected by applicable copyright and intellectual property laws.</p>
+      <p>All content on this website, including text, graphics, logos, photography, design, and code, is the property of Pearl Precision and is protected by applicable copyright and intellectual property laws.</p>
       <p>You may not reproduce, distribute, modify, or create derivative works from any content on this site without prior written permission. Limited personal, non-commercial use is permitted provided attribution is maintained and no content is altered.</p>
     </div>
 
@@ -510,7 +551,7 @@
       <p class="terms-section__number">05</p>
       <h2 class="terms-section__title">Third-Party Services & Links</h2>
       <p>This website contains links to third-party platforms, including our booking system (<a href="https://pearlprecisionwellness.janeapp.com/" target="_blank" rel="noopener">Jane</a>), social media profiles, and other external resources. These links are provided for your convenience and do not imply endorsement.</p>
-      <p>Pearl Precision Wellness has no control over third-party websites and assumes no responsibility for their content, privacy practices, or availability. Your use of any third-party site is governed by that site's own terms.</p>
+      <p>Pearl Precision has no control over third-party websites and assumes no responsibility for their content, privacy practices, or availability. Your use of any third-party site is governed by that site's own terms.</p>
     </div>
 
     <!-- 6 -->
@@ -518,14 +559,14 @@
       <p class="terms-section__number">06</p>
       <h2 class="terms-section__title">Booking & Appointments</h2>
       <p>Scheduling a discovery call or consultation through this website or our booking platform does not guarantee a provider-patient relationship. A formal relationship is established only upon mutual agreement and execution of a patient intake agreement.</p>
-      <p>Appointment cancellation and rescheduling policies are communicated at the time of booking through Jane. Pearl Precision Wellness reserves the right to decline or discontinue services at its discretion.</p>
+      <p>Appointment cancellation and rescheduling policies are communicated at the time of booking through Jane. Pearl Precision reserves the right to decline or discontinue services at its discretion.</p>
     </div>
 
     <!-- 7 -->
     <div class="terms-section">
       <p class="terms-section__number">07</p>
       <h2 class="terms-section__title">Limitation of Liability</h2>
-      <p>To the fullest extent permitted by applicable law, Pearl Precision Wellness and its providers shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of this website or reliance on any information contained herein.</p>
+      <p>To the fullest extent permitted by applicable law, Pearl Precision and its providers shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of this website or reliance on any information contained herein.</p>
       <p>We do not warrant that the website will be uninterrupted, error-free, or free of viruses or other harmful components. All content is provided "as is" without warranties of any kind, express or implied.</p>
     </div>
 
@@ -547,7 +588,7 @@
     <div class="terms-section">
       <p class="terms-section__number">10</p>
       <h2 class="terms-section__title">Changes to These Terms</h2>
-      <p>Pearl Precision Wellness reserves the right to update or modify these Terms of Use at any time without prior notice. Changes will be effective immediately upon posting to this page. Your continued use of the website following any changes constitutes your acceptance of the revised Terms. We encourage you to review this page periodically.</p>
+      <p>Pearl Precision reserves the right to update or modify these Terms of Use at any time without prior notice. Changes will be effective immediately upon posting to this page. Your continued use of the website following any changes constitutes your acceptance of the revised Terms. We encourage you to review this page periodically.</p>
     </div>
 
     <!-- Contact callout -->
@@ -569,7 +610,7 @@
     </div>
     <div class="footer-main">
       <div class="footer-brand">
-        <a href="/home" class="footer-brand__logo"><img src="/ppw-mark-white.png" alt="" width="17" height="24">Pearl Precision Wellness</a>
+        <a href="/home" class="footer-brand__logo" aria-label="Pearl Precision"><img src="/ppw-mark-white.png" alt="" width="17" height="24"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
         <p class="footer-brand__tagline">Integrative Dermatology for Skin, Gut, Hormones, and Whole-Body Health</p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/pearlprecisionwellness/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram">
@@ -585,7 +626,6 @@
         <ul class="footer-col__list">
           <li><a href="/home/#our-focus">About</a></li>
           <li><a href="/integrative-dermatology">Integrative Dermatology</a></li>
-          <li><a href="/functional-medicine">Functional Medicine</a></li>
           <li><a href="/medical-dermatology">Medical Dermatology</a></li>
           <li><a href="/aesthetics">Aesthetics</a></li>
           <li><a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener">Clients</a></li>
@@ -608,8 +648,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-bottom__copy">© 2026 Pearl Precision Wellness. All Rights Reserved.</p>
+      <p class="footer-bottom__copy">© 2026 Pearl Precision. All Rights Reserved.</p>
       <div class="footer-bottom__legal">
+        <a href="/billing-and-insurance">Billing &amp; Insurance</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
       </div>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gut Health, Pearl Precision Wellness</title>
-  <meta name="description" content="Root-cause functional medicine for IBS, bloating, SIBO, leaky gut, food sensitivities, and digestive dysfunction. Pearl Precision Wellness, Centennial, CO." />
+  <title>Gut Health, Pearl Precision</title>
+  <meta name="description" content="Root-cause care for IBS, bloating, SIBO, leaky gut, food sensitivities, and digestive dysfunction. Pearl Precision, Centennial, CO." />
   <link rel="icon" type="image/png" href="/ppw-logo-icon.png" />
   <link rel="apple-touch-icon" href="/ppw-logo-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,8 +30,48 @@
 
     /* ── NAV ── */
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: var(--cream); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; height: 80px; border-bottom: 1px solid rgba(207,123,114,0.15); }
-    .nav-logo {display:inline-flex;align-items:center;gap:10px; font-family: 'Raleway', sans-serif; font-weight: 400; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--coral-dark); }
-    .nav-logo img { height: 28px; width: auto; display: block; }
+    
+    
+    
+    .nav-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--coral-dark);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .nav-logo img { height: 36px; width: auto; display: block; }
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .brand-lockup__name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 0.95;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: inherit;
+    }
+    .brand-lockup__sub {
+      display: block;
+      width: 100%;
+      padding-top: 4px;
+      border-top: 1px solid rgba(207,123,114,0.35);
+      font-family: 'Raleway', sans-serif;
+      font-weight: 400;
+      font-size: 9px;
+      line-height: 1;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--coral);
+      white-space: nowrap;
+    }
+
     .nav-links { display: flex; align-items: center; gap: 12px; }
     .nav-link { font-family: 'Raleway', sans-serif; font-weight: 300; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--coral-dark); position: relative; transition: color 0.2s; white-space: nowrap; }
     .nav-link::after { content: ''; position: absolute; bottom: -3px; left: 0; right: 0; height: 1px; background: var(--coral); transform: scaleX(0); transition: transform 0.25s ease; }
@@ -247,8 +287,25 @@
     .footer-cta__btn { display: inline-block; border: 1.5px solid var(--white); border-radius: 50px; padding: 14px 36px; font-family: 'Raleway', sans-serif; font-weight: 500; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--white); white-space: nowrap; flex-shrink: 0; transition: background 0.25s, color 0.25s; }
     .footer-cta__btn:hover { background: var(--white); color: var(--salmon-bg); }
     .footer-main { padding: 60px 80px 48px; display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 64px; }
-    .footer-brand__logo { font-family: 'Raleway', sans-serif; font-weight: 400; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--white); display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
-    .footer-brand__logo img { height: 24px; width: auto; display: block; }
+    
+    
+    
+    .footer-brand__logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--white);
+      margin-bottom: 14px;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .footer-brand__logo img { height: 34px; width: auto; display: block; }
+    .footer-brand__logo .brand-lockup__name { font-size: 24px; }
+    .footer-brand__logo .brand-lockup__sub {
+      color: rgba(255,255,255,0.78);
+      border-top-color: rgba(255,255,255,0.35);
+    }
+
     .footer-brand__tagline { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-style: italic; font-size: 15px; color: rgba(255,255,255,0.7); line-height: 1.65; margin-bottom: 32px; max-width: 360px; }
     .footer-socials { display: flex; gap: 12px; }
     .footer-social { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,0.35); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); transition: background 0.25s, border-color 0.25s, transform 0.2s; }
@@ -301,6 +358,11 @@
       .footer-bottom { padding: 18px 32px; flex-direction: column; align-items: flex-start; gap: 10px; }
     }
     @media (max-width: 600px) {
+
+      .nav-logo img { height: 30px; }
+      .brand-lockup__name { font-size: 20px; }
+      .brand-lockup__sub { font-size: 8px; letter-spacing: 0.12em; padding-top: 3px; }
+
       .conditions-grid { grid-template-columns: 1fr; }
       .approach-steps { grid-template-columns: 1fr; }
       .framework-grid { grid-template-columns: 1fr; }
@@ -313,11 +375,10 @@
 
   <!-- NAV -->
   <nav>
-    <a href="/home" class="nav-logo"><img src="/ppw-mark.png" alt="" width="20" height="28">Pearl Precision Wellness</a>
+    <a href="/home" class="nav-logo" aria-label="Pearl Precision"><img src="/ppw-mark.png" alt="" width="20" height="28"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
     <div class="nav-links">
       <a href="/home/#our-focus" class="nav-link">About</a>
       <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-      <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
       <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
       <a href="/aesthetics" class="nav-link">Aesthetics</a>
       <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -332,7 +393,6 @@
   <div class="nav-mobile" id="mobileNav">
     <a href="/home/#our-focus" class="nav-link">About</a>
     <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-    <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
     <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
     <a href="/aesthetics" class="nav-link">Aesthetics</a>
     <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -451,7 +511,7 @@
       <div class="cond-card">
         <div class="cond-card__icon">✦</div>
         <h3 class="cond-card__name">IBD Support &amp; Remission Maintenance</h3>
-        <p class="cond-card__desc">Functional adjunct support for Crohn's disease and ulcerative colitis, reducing inflammatory burden, supporting mucosal healing, and extending remission alongside conventional gastroenterology care.</p>
+        <p class="cond-card__desc">Adjunct support for Crohn's disease and ulcerative colitis, reducing inflammatory burden, supporting mucosal healing, and extending remission alongside conventional gastroenterology care.</p>
       </div>
 
     </div>
@@ -466,7 +526,7 @@
         <div class="conventional-gap__body">
           <p>Conventional gastroenterology is essential for ruling out structural disease, cancer, ulcers, anatomical abnormalities. Colonoscopies, endoscopies, and imaging are irreplaceable for that purpose.</p>
           <p>But when those tests come back normal and you're still struggling daily, the standard response is often a diagnosis of IBS and a referral to a low-FODMAP diet app. That's not a solution, it's a management strategy for a problem that hasn't been investigated.</p>
-          <p>Functional medicine goes further: we use advanced microbiome testing, intestinal permeability markers, SIBO breath testing, food sensitivity panels, and organic acid testing to understand the actual physiology driving your symptoms. Then we build a protocol around that data.</p>
+          <p>Our approach goes further: we use advanced microbiome testing, intestinal permeability markers, SIBO breath testing, food sensitivity panels, and organic acid testing to understand the actual physiology driving your symptoms. Then we build a protocol around that data.</p>
         </div>
       </div>
       <div>
@@ -516,7 +576,7 @@
   <section class="framework">
     <p class="framework__label">Our methodology</p>
     <h2 class="framework__title">The 5R Gut<br>Restoration Framework</h2>
-    <p class="framework__sub">The 5R protocol is the evidence-based standard for functional gut restoration, a stepwise approach that addresses each layer of gut dysfunction systematically rather than treating symptoms in isolation.</p>
+    <p class="framework__sub">The 5R protocol is the evidence-based standard for gut restoration, a stepwise approach that addresses each layer of gut dysfunction systematically rather than treating symptoms in isolation.</p>
     <div class="framework-grid">
       <div class="framework-step">
         <div class="framework-step__letter">R</div>
@@ -562,7 +622,7 @@
       <div>
         <p class="testing-section__label">What we test</p>
         <h2 class="testing-section__title">Advanced Gut Diagnostics</h2>
-        <p class="testing-section__body">Standard gastroenterology testing rules out disease. Functional testing reveals the actual state of your gut ecosystem, microbiome composition, barrier integrity, digestive capacity, and immune reactivity.</p>
+        <p class="testing-section__body">Standard gastroenterology testing rules out disease. Advanced testing reveals the actual state of your gut ecosystem, microbiome composition, barrier integrity, digestive capacity, and immune reactivity.</p>
         <a href="https://pearlprecisionwellness.janeapp.com/" target="_blank" rel="noopener" class="btn-outline-coral">Discuss Your Testing</a>
       </div>
       <div class="testing-grid">
@@ -606,7 +666,7 @@
           <div class="faq-icon"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="6" y1="1" x2="6" y2="11"/><line x1="1" y1="6" x2="11" y2="6"/></svg></div>
         </button>
         <div class="faq-answer">
-          <p class="faq-a">Yes, and this is exactly the patient we see most often. A normal colonoscopy rules out structural disease like cancer, IBD, and polyps, which is important. But it tells us almost nothing about your microbiome composition, intestinal permeability, SIBO, digestive enzyme function, or food reactivity. Functional gut testing looks at an entirely different layer of gut physiology that conventional gastroenterology doesn't assess.</p>
+          <p class="faq-a">Yes, and this is exactly the patient we see most often. A normal colonoscopy rules out structural disease like cancer, IBD, and polyps, which is important. But it tells us almost nothing about your microbiome composition, intestinal permeability, SIBO, digestive enzyme function, or food reactivity. Advanced gut testing looks at an entirely different layer of gut physiology that conventional gastroenterology doesn't assess.</p>
         </div>
       </div>
 
@@ -657,7 +717,7 @@
   <section class="condition-cta">
     <h2 class="condition-cta__title">Your gut might be the key to everything.</h2>
     <div>
-      <p class="condition-cta__body">Start with a free discovery call. We'll talk through your digestive history, what you've already tried, and whether functional gut medicine can help you find real answers.</p>
+      <p class="condition-cta__body">Start with a free discovery call. We'll talk through your digestive history, what you've already tried, and whether this approach can help you find real answers.</p>
       <a href="https://pearlprecisionwellness.janeapp.com/" target="_blank" rel="noopener" class="btn-white">Book an Appointment</a>
     </div>
   </section>
@@ -670,7 +730,7 @@
     </div>
     <div class="footer-main">
       <div class="footer-brand">
-        <a href="/home" class="footer-brand__logo"><img src="/ppw-mark-white.png" alt="" width="17" height="24">Pearl Precision Wellness</a>
+        <a href="/home" class="footer-brand__logo" aria-label="Pearl Precision"><img src="/ppw-mark-white.png" alt="" width="17" height="24"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
         <p class="footer-brand__tagline">Integrative Dermatology for Skin, Gut, Hormones, and Whole-Body Health</p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/pearlprecisionwellness/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram">
@@ -686,7 +746,6 @@
         <ul class="footer-col__list">
           <li><a href="/home/#our-focus">About</a></li>
           <li><a href="/integrative-dermatology">Integrative Dermatology</a></li>
-          <li><a href="/functional-medicine">Functional Medicine</a></li>
           <li><a href="/medical-dermatology">Medical Dermatology</a></li>
           <li><a href="/aesthetics">Aesthetics</a></li>
           <li><a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener">Clients</a></li>
@@ -709,8 +768,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-bottom__copy">© 2026 Pearl Precision Wellness. All Rights Reserved.</p>
+      <p class="footer-bottom__copy">© 2026 Pearl Precision. All Rights Reserved.</p>
       <div class="footer-bottom__legal">
+        <a href="/billing-and-insurance">Billing &amp; Insurance</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
       </div>

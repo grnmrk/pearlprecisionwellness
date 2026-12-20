@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pearl Precision Wellness</title>
+  <title>Pearl Precision</title>
   <link rel="icon" type="image/png" href="/ppw-logo-icon.png" />
   <link rel="apple-touch-icon" href="/ppw-logo-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -53,18 +53,48 @@
       border-bottom: 1px solid rgba(207,123,114,0.15);
     }
 
+    
+    
+
+    
     .nav-logo {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-family: var(--font-body);
-      font-weight: 400;
-      font-size: 13px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
+      gap: 11px;
       color: var(--coral-dark);
+      text-transform: none;
+      letter-spacing: 0;
     }
-    .nav-logo img { height: 28px; width: auto; display: block; }
+    .nav-logo img { height: 36px; width: auto; display: block; }
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .brand-lockup__name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 0.95;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: inherit;
+    }
+    .brand-lockup__sub {
+      display: block;
+      width: 100%;
+      padding-top: 4px;
+      border-top: 1px solid rgba(207,123,114,0.35);
+      font-family: 'Raleway', sans-serif;
+      font-weight: 400;
+      font-size: 9px;
+      line-height: 1;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--coral);
+      white-space: nowrap;
+    }
 
     .nav-links { display: flex; align-items: center; gap: 12px; }
 
@@ -229,6 +259,20 @@
       letter-spacing: -0.01em;
       margin-bottom: 40px;
     }
+    .brand-display__sub {
+      display: block;
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(207,123,114,0.35);
+      max-width: 420px;
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--coral-dark);
+      line-height: 1.4;
+    }
 
     .brand-subhead {
       font-family: var(--font-body);
@@ -306,7 +350,7 @@
 
 .services-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 2px;
       background: rgba(207,123,114,0.12);
     }
@@ -687,17 +731,25 @@
       gap: 64px;
     }
 
+    
+    
+    
     .footer-brand__logo {
-      font-family: var(--font-body);
-      font-weight: 400;
-      font-size: 12px;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 11px;
       color: var(--white);
-      display: flex; align-items: center; gap: 10px;
       margin-bottom: 14px;
+      text-transform: none;
+      letter-spacing: 0;
     }
-    .footer-brand__logo img { height: 24px; width: auto; display: block; }
+    .footer-brand__logo img { height: 34px; width: auto; display: block; }
+    .footer-brand__logo .brand-lockup__name { font-size: 24px; }
+    .footer-brand__logo .brand-lockup__sub {
+      color: rgba(255,255,255,0.78);
+      border-top-color: rgba(255,255,255,0.35);
+    }
+
     .footer-brand__tagline {
       font-family: var(--font-display);
       font-weight: 300;
@@ -785,7 +837,7 @@
 
     @media (max-width: 900px) {
       nav { padding: 0 24px; }
-      .nav-logo { font-size: 11px; }
+      
       .nav-links { display: none; }
       .nav-hamburger { display: flex; }
 
@@ -821,6 +873,11 @@
     }
 
     @media (max-width: 600px) {
+
+      .nav-logo img { height: 30px; }
+      .brand-lockup__name { font-size: 20px; }
+      .brand-lockup__sub { font-size: 8px; letter-spacing: 0.12em; padding-top: 3px; }
+
       .services-grid { grid-template-columns: 1fr; }
       .tools-cards { grid-template-columns: 1fr; }
       .footer-main { grid-template-columns: 1fr; gap: 32px; }
@@ -836,11 +893,10 @@
        NAVIGATION
   ═══════════════════════════ -->
   <nav>
-    <a href="/home" class="nav-logo"><img src="/ppw-mark.png" alt="" width="20" height="28">Pearl Precision Wellness</a>
+    <a href="/home" class="nav-logo" aria-label="Pearl Precision"><img src="/ppw-mark.png" alt="" width="20" height="28"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
     <div class="nav-links">
       <a href="/home/#our-focus" class="nav-link">About</a>
       <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-      <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
       <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
       <a href="/aesthetics" class="nav-link">Aesthetics</a>
       <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -855,7 +911,6 @@
   <div class="nav-mobile" id="mobileNav">
     <a href="/home/#our-focus" class="nav-link">About</a>
     <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-    <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
     <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
     <a href="/aesthetics" class="nav-link">Aesthetics</a>
     <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -878,7 +933,7 @@
     <div class="hero-content">
       <h1 class="hero-heading">Integrative Dermatology for Skin, Gut, Hormones, and Whole-Body Health</h1>
       <p class="hero-sub">Your skin is telling you something. We help you understand what.</p>
-      <p class="hero-body">Where dermatology expertise meets functional medicine, we look beyond the surface to uncover the deeper factors influencing your skin and overall health.</p>
+      <p class="hero-body">Where dermatology expertise meets whole-body care, we look beyond the surface to uncover the deeper factors influencing your skin and overall health.</p>
       <a href="https://pearlprecisionwellness.janeapp.com/" target="_blank" rel="noopener" class="btn-outline">Book an<br>Appointment</a>
     </div>
   </section>
@@ -888,7 +943,7 @@
   ═══════════════════════════ -->
   <section id="brand-statement">
     <div class="brand-left">
-      <div class="brand-display">Pearl<br>Precision<br>Wellness</div>
+      <div class="brand-display">Pearl<br>Precision<span class="brand-display__sub">Dermatology and Wellness</span></div>
       <p class="brand-subhead">Integrative dermatology looks beyond the skin to understand what's driving it.</p>
       <p class="brand-body">
         You've tried the prescription.<br>
@@ -899,7 +954,7 @@
         Your eczema keeps coming back.<br>
         Your sleep or cycles are off.<br>
         You feel inflamed, exhausted, or defeated.<br><br>
-        At Pearl Precision Wellness, dermatology expertise meets functional medicine to connect the dots between your skin and what's happening within.
+        At Pearl Precision, dermatology expertise meets whole-body care to connect the dots between your skin and what's happening within.
       </p>
     </div>
     <div class="brand-image">
@@ -946,17 +1001,12 @@
   ═══════════════════════════ -->
   <section id="our-services">
     <div class="services-frame">
-      <p class="pillars-intro">Integrative dermatology, functional medicine, medical dermatology, and aesthetics.</p>
+      <p class="pillars-intro">Integrative dermatology, medical dermatology, and aesthetics.</p>
       <div class="services-grid">
         <article class="pillar-card">
           <h3 class="pillar-title">Integrative Dermatology</h3>
           <p class="pillar-body">Longer visits that look at your skin alongside hormones, nutrition, gut health, stress, and other factors that may be contributing.</p>
           <a href="/integrative-dermatology" class="pillar-link">Learn More</a>
-        </article>
-        <article class="pillar-card">
-          <h3 class="pillar-title">Functional Medicine</h3>
-          <p class="pillar-body">Whole-body investigation for gut health, hormones, thyroid, inflammation, fatigue, and chronic symptoms. Root-cause care through advanced labs, personalized protocols, and ongoing support.</p>
-          <a href="/functional-medicine" class="pillar-link">Learn More</a>
         </article>
         <article class="pillar-card">
           <h3 class="pillar-title">Medical Dermatology</h3>
@@ -965,7 +1015,7 @@
         </article>
         <article class="pillar-card">
           <h3 class="pillar-title">Aesthetics</h3>
-          <p class="pillar-body">Medical-grade aesthetic treatments informed by dermatology and functional medicine. Cosmetic consultations and skin quality procedures designed with clinical depth.</p>
+          <p class="pillar-body">Medical-grade aesthetic treatments informed by dermatology. Cosmetic consultations and skin quality procedures designed with clinical depth.</p>
           <a href="/aesthetics" class="pillar-link">Learn More</a>
         </article>
       </div>
@@ -982,12 +1032,12 @@
     <div class="provider-inner">
       <div class="provider-text">
         <h2 class="provider-name">Megan Pattee, PA-C</h2>
-        <p class="provider-title">Physician Assistant | Functional Medicine &amp; Dermatology</p>
+        <p class="provider-title">Physician Assistant | Integrative Dermatology</p>
         <div class="provider-bio">
-          <p>Megan is a board-certified Physician Assistant with a clinical foundation in dermatology and advanced training in functional medicine. Early in her dermatology career, she developed a deep appreciation for the ways internal health can manifest externally, from hair loss and acne to inflammatory skin conditions.</p>
-          <p>While she valued the effectiveness of conventional treatments, she often found herself wanting to look deeper. Many patients were managing their symptoms while still asking the same underlying question: Why is this happening? That question ultimately led Megan to pursue additional training in functional medicine.</p>
+          <p>Megan is a board-certified Physician Assistant with a clinical foundation in dermatology and advanced training in whole-body, root-cause care. Early in her dermatology career, she developed a deep appreciation for the ways internal health can manifest externally, from hair loss and acne to inflammatory skin conditions.</p>
+          <p>While she valued the effectiveness of conventional treatments, she often found herself wanting to look deeper. Many patients were managing their symptoms while still asking the same underlying question: Why is this happening? That question ultimately led Megan to pursue additional training in whole-body, root-cause care.</p>
           <p>Through this lens, she expanded her approach beyond symptom management to a more comprehensive investigation, examining the interconnected factors that influence internal and external health, including hormones, gut health, nutrition, metabolism, inflammation, and nervous system regulation.</p>
-          <p>Her care integrates evidence-based medicine with comprehensive functional assessment to better understand the factors contributing to each patient's unique presentation. She develops personalized, data-informed treatment strategies designed to support meaningful, sustainable improvement of skin and overall health.</p>
+          <p>Her care integrates evidence-based medicine with comprehensive assessment to better understand the factors contributing to each patient's unique presentation. She develops personalized, data-informed treatment strategies designed to support meaningful, sustainable improvement of skin and overall health.</p>
           <p>Megan believes that the skin can often provide valuable insight into what is happening beneath the surface. Her work is centered on understanding the full picture, identifying patterns and contributing factors, and creating thoughtful, individualized care with intention and precision.</p>
         </div>
       </div>
@@ -1160,7 +1210,7 @@
 
       <!-- Brand + socials -->
       <div class="footer-brand">
-        <a href="/home" class="footer-brand__logo"><img src="/ppw-mark-white.png" alt="" width="17" height="24">Pearl Precision Wellness</a>
+        <a href="/home" class="footer-brand__logo" aria-label="Pearl Precision"><img src="/ppw-mark-white.png" alt="" width="17" height="24"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
         <p class="footer-brand__tagline">Integrative Dermatology for Skin, Gut, Hormones, and Whole-Body Health</p>
         <div class="footer-socials">
 
@@ -1183,7 +1233,6 @@
         <ul class="footer-col__list">
           <li><a href="/home/#our-focus">About</a></li>
           <li><a href="/integrative-dermatology">Integrative Dermatology</a></li>
-          <li><a href="/functional-medicine">Functional Medicine</a></li>
           <li><a href="/medical-dermatology">Medical Dermatology</a></li>
           <li><a href="/aesthetics">Aesthetics</a></li>
           <li><a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener">Clients</a></li>
@@ -1211,8 +1260,9 @@
 
     <!-- Bottom bar -->
     <div class="footer-bottom">
-      <p class="footer-bottom__copy">© 2026 Pearl Precision Wellness. All Rights Reserved.</p>
+      <p class="footer-bottom__copy">© 2026 Pearl Precision. All Rights Reserved.</p>
       <div class="footer-bottom__legal">
+        <a href="/billing-and-insurance">Billing &amp; Insurance</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
       </div>

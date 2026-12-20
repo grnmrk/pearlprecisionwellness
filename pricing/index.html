@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pricing, Pearl Precision Wellness</title>
-  <meta name="description" content="Visit pricing for integrative dermatology, functional medicine, medical dermatology, and aesthetics. Pearl Precision Wellness, Centennial, CO." />
+  <title>Pricing, Pearl Precision</title>
+  <meta name="description" content="Visit pricing for integrative dermatology, medical dermatology, and aesthetics. Pearl Precision, Centennial, CO." />
   <link rel="icon" type="image/png" href="/ppw-logo-icon.png" />
   <link rel="apple-touch-icon" href="/ppw-logo-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,8 +30,48 @@
 
     /* ── NAV ── */
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: var(--cream); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; height: 80px; border-bottom: 1px solid rgba(207,123,114,0.15); }
-    .nav-logo {display:inline-flex;align-items:center;gap:10px; font-family: 'Raleway', sans-serif; font-weight: 400; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--coral-dark); }
-    .nav-logo img { height: 28px; width: auto; display: block; }
+    
+    
+    
+    .nav-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--coral-dark);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .nav-logo img { height: 36px; width: auto; display: block; }
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .brand-lockup__name {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 0.95;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: inherit;
+    }
+    .brand-lockup__sub {
+      display: block;
+      width: 100%;
+      padding-top: 4px;
+      border-top: 1px solid rgba(207,123,114,0.35);
+      font-family: 'Raleway', sans-serif;
+      font-weight: 400;
+      font-size: 9px;
+      line-height: 1;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--coral);
+      white-space: nowrap;
+    }
+
     .nav-links { display: flex; align-items: center; gap: 12px; }
     .nav-link { font-family: 'Raleway', sans-serif; font-weight: 300; font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--coral-dark); position: relative; transition: color 0.2s; white-space: nowrap; }
     .nav-link::after { content: ''; position: absolute; bottom: -3px; left: 0; right: 0; height: 1px; background: var(--coral); transform: scaleX(0); transition: transform 0.25s ease; }
@@ -158,8 +198,25 @@
     .footer-cta__btn { display: inline-block; border: 1.5px solid var(--white); border-radius: 50px; padding: 14px 36px; font-family: 'Raleway', sans-serif; font-weight: 500; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--white); white-space: nowrap; flex-shrink: 0; transition: background 0.25s, color 0.25s; }
     .footer-cta__btn:hover { background: var(--white); color: var(--salmon-bg); }
     .footer-main { padding: 60px 80px 48px; display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 64px; }
-    .footer-brand__logo { font-family: 'Raleway', sans-serif; font-weight: 400; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--white); display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
-    .footer-brand__logo img { height: 24px; width: auto; display: block; }
+    
+    
+    
+    .footer-brand__logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      color: var(--white);
+      margin-bottom: 14px;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .footer-brand__logo img { height: 34px; width: auto; display: block; }
+    .footer-brand__logo .brand-lockup__name { font-size: 24px; }
+    .footer-brand__logo .brand-lockup__sub {
+      color: rgba(255,255,255,0.78);
+      border-top-color: rgba(255,255,255,0.35);
+    }
+
     .footer-brand__tagline { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-style: italic; font-size: 15px; color: rgba(255,255,255,0.7); line-height: 1.65; margin-bottom: 32px; max-width: 360px; }
     .footer-socials { display: flex; gap: 12px; }
     .footer-social { width: 38px; height: 38px; border: 1px solid rgba(255,255,255,0.35); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--white); transition: background 0.25s, border-color 0.25s, transform 0.2s; }
@@ -193,6 +250,11 @@
       .footer-bottom { padding: 18px 32px; flex-direction: column; align-items: flex-start; gap: 10px; }
     }
     @media (max-width: 600px) {
+
+      .nav-logo img { height: 30px; }
+      .brand-lockup__name { font-size: 20px; }
+      .brand-lockup__sub { font-size: 8px; letter-spacing: 0.12em; padding-top: 3px; }
+
       .footer-main { grid-template-columns: 1fr; gap: 32px; }
     }
   @media(max-width:1260px){.nav-links{display:none}.nav-hamburger{display:flex}}
@@ -202,11 +264,10 @@
 
   <!-- NAV -->
   <nav>
-    <a href="/home" class="nav-logo"><img src="/ppw-mark.png" alt="" width="20" height="28">Pearl Precision Wellness</a>
+    <a href="/home" class="nav-logo" aria-label="Pearl Precision"><img src="/ppw-mark.png" alt="" width="20" height="28"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
     <div class="nav-links">
       <a href="/home/#our-focus" class="nav-link">About</a>
       <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-      <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
       <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
       <a href="/aesthetics" class="nav-link">Aesthetics</a>
       <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -221,7 +282,6 @@
   <div class="nav-mobile" id="mobileNav">
     <a href="/home/#our-focus" class="nav-link">About</a>
     <a href="/integrative-dermatology" class="nav-link">Integrative Dermatology</a>
-    <a href="/functional-medicine" class="nav-link">Functional Medicine</a>
     <a href="/medical-dermatology" class="nav-link">Medical Dermatology</a>
     <a href="/aesthetics" class="nav-link">Aesthetics</a>
     <a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener" class="nav-link">Clients</a>
@@ -234,8 +294,8 @@
   <section class="pricing-hero">
     <p class="pricing-hero__eyebrow">Services &amp; Pricing</p>
     <h1 class="pricing-hero__title">Pricing</h1>
-    <p class="pricing-hero__lead">Visit pricing for integrative dermatology, functional medicine, medical dermatology, and aesthetics.</p>
-    <p class="pricing-hero__note">Pearl Precision Wellness is a private-pay practice. We provide superbills for out-of-network reimbursement when applicable.</p>
+    <p class="pricing-hero__lead">Visit pricing for integrative dermatology, medical dermatology, and aesthetics.</p>
+    <p class="pricing-hero__note">Pearl Precision is a private-pay practice. We provide superbills for out-of-network reimbursement when applicable. See <a href="/billing-and-insurance" style="color:var(--coral-dark);border-bottom:1px solid rgba(207,123,114,0.35);">billing and insurance</a> for details.</p>
   </section>
 
   <!-- INTEGRATIVE DERMATOLOGY -->
@@ -372,69 +432,6 @@
     </div>
   </section>
 
-  <!-- FUNCTIONAL MEDICINE -->
-  <section class="pricing-section" id="functional-medicine-pricing">
-    <div class="pricing-section__header">
-      <h2 class="pricing-section__title">Functional Medicine</h2>
-      <p class="pricing-section__sub">Visit pricing for functional medicine. Laboratory testing is billed separately when applicable.</p>
-    </div>
-
-    <div class="visit-table-wrap">
-      <table class="visit-table">
-        <thead>
-          <tr>
-            <th>Service</th>
-            <th>Price</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>
-              <span class="visit-table__name">Functional Medicine Initial</span>
-              <span class="visit-table__desc">Comprehensive whole-body intake for gut health, hormones, thyroid, inflammation, and chronic symptoms.</span>
-            </td>
-            <td><span class="visit-table__price">$375</span></td>
-          </tr>
-          <tr>
-            <td>
-              <span class="visit-table__name">Functional Medicine Follow-Up</span>
-              <span class="visit-table__desc">Protocol review, prescription adjustments, and progress check-in. Does not include laboratory review.</span>
-            </td>
-            <td><span class="visit-table__price">$225</span></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- PACKAGE -->
-  <section class="pricing-section pricing-section--cream" id="packages">
-    <div class="pricing-section__header">
-      <p class="pricing-section__label">Functional Medicine Packages</p>
-      <h2 class="pricing-section__title">Ongoing Support</h2>
-      <p class="pricing-section__sub">Structured care packages for patients who want a comprehensive path not just individual visits.</p>
-    </div>
-
-    <div class="package-card">
-      <div>
-        <p class="package-card__label">Most Comprehensive</p>
-        <h3 class="package-card__title">Functional Reset</h3>
-        <p class="package-card__body">A bundled care package for patients ready to commit to a full functional medicine protocol with ongoing provider access.</p>
-        <ul class="package-card__features">
-          <li>Initial visit</li>
-          <li>Lab interpretation</li>
-          <li>Three follow-up visits</li>
-          <li>Unlimited secure messaging</li>
-        </ul>
-      </div>
-      <div class="package-card__right">
-        <p class="package-card__price">$1,295</p>
-        <p class="package-card__price-sub">Care package</p>
-        <a href="https://pearlprecisionwellness.janeapp.com/" target="_blank" rel="noopener" class="package-card__cta">Book an Appointment</a>
-      </div>
-    </div>
-  </section>
-
   <!-- CTA -->
   <section class="pricing-cta">
     <p class="pricing-cta__text">Book an appointment.</p>
@@ -451,7 +448,7 @@
     </div>
     <div class="footer-main">
       <div class="footer-brand">
-        <a href="/home" class="footer-brand__logo"><img src="/ppw-mark-white.png" alt="" width="17" height="24">Pearl Precision Wellness</a>
+        <a href="/home" class="footer-brand__logo" aria-label="Pearl Precision"><img src="/ppw-mark-white.png" alt="" width="17" height="24"><span class="brand-lockup"><span class="brand-lockup__name">Pearl Precision</span><span class="brand-lockup__sub">Dermatology and Wellness</span></span></a>
         <p class="footer-brand__tagline">Integrative Dermatology for Skin, Gut, Hormones, and Whole-Body Health</p>
         <div class="footer-socials">
           <a href="https://www.instagram.com/pearlprecisionwellness/" target="_blank" rel="noopener" class="footer-social" aria-label="Instagram">
@@ -467,7 +464,6 @@
         <ul class="footer-col__list">
           <li><a href="/home/#our-focus">About</a></li>
           <li><a href="/integrative-dermatology">Integrative Dermatology</a></li>
-          <li><a href="/functional-medicine">Functional Medicine</a></li>
           <li><a href="/medical-dermatology">Medical Dermatology</a></li>
           <li><a href="/aesthetics">Aesthetics</a></li>
           <li><a href="https://pearlprecisionwellness.janeapp.com/login" target="_blank" rel="noopener">Clients</a></li>
@@ -489,8 +485,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-bottom__copy">© 2026 Pearl Precision Wellness. All Rights Reserved.</p>
+      <p class="footer-bottom__copy">© 2026 Pearl Precision. All Rights Reserved.</p>
       <div class="footer-bottom__legal">
+        <a href="/billing-and-insurance">Billing &amp; Insurance</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>
       </div>
